@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GUESS THE NUMBER - Brutalist Edition</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts for Brutalist Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Decorative Brutalist Elements -->
+    <div class="deco deco-1" aria-hidden="true">*</div>
+    <div class="deco deco-2" aria-hidden="true">!!</div>
+    <div class="deco sticker" aria-hidden="true">LUCK</div>
+
+    <main class="game-container brutal-box" id="game-card">
+        
+        <header class="game-header">
+            <h1>GUESS<br>THE<br>NUMBER</h1>
+            <p class="instruction brutal-highlight">I'm thinking of a number...</p>
+            <div class="range-indicator brutal-badge">RANGE: 1 TO 100</div>
+        </header>
+
+        <section class="game-controls">
+            <input 
+                type="number" 
+                id="guess-input" 
+                class="brutal-input" 
+                placeholder="???" 
+                min="1" 
+                max="100"
+                autocomplete="off"
+            >
+            <button id="guess-btn" class="brutal-btn primary-btn">GUESS</button>
+        </section>
+
+        <section class="feedback-section">
+            <div id="feedback-display" class="feedback-text">AWAITING INPUT</div>
+        </section>
+
+        <section class="game-stats">
+            <div class="stat-box">
+                <span class="stat-label">ATTEMPTS</span>
+                <span id="attempts-display" class="stat-value">0</span>
+            </div>
+            <div class="stat-box history-box">
+                <span class="stat-label">PREVIOUS GUESSES</span>
+                <span id="history-display" class="history-value">-</span>
+            </div>
+        </section>
+
+        <button id="restart-btn" class="brutal-btn secondary-btn hidden">NEW GAME</button>
+        
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
